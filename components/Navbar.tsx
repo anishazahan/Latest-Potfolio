@@ -56,7 +56,7 @@ const FloatingTech = ({
     className="absolute z-0 pointer-events-none hidden lg:block"
     style={{ left: x, top: y }}
   >
-    <div className="bg-[#b19777]/10 border border-[#b19777]/20 backdrop-blur-sm p-4 rounded-2xl flex items-center gap-3 shadow-[0_0_30px_rgba(177,151,119,0.05)]">
+    <div className="bg-[#b19777]/10 border border-[#b19777]/20 backdrop-blur-sm p-3 px-4 rounded-sm flex items-center gap-3 shadow-[0_0_30px_rgba(177,151,119,0.05)]">
       {children}
     </div>
   </motion.div>

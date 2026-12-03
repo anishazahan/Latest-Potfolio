@@ -7,6 +7,31 @@ export function cn(...inputs: ClassValue[]) {
 
 export const data = [
   {
+    id: "14",
+    img: "/gadgetfix.png",
+    name: "GadgetFIX — Repair Shop ERP",
+    description: [
+      "Built a 10-module ERP dashboard (Service Orders, Customers, Devices, Inventory, Billing, Reports, Technicians, Staff) with a strictly enforced repair order state machine and 4 role-based access levels",
+      "Engineered real-time cross-module data sync using TanStack Query cache invalidation — logging parts on a repair instantly updates inventory, and closing an order auto-generates a tax-applied invoice",
+      "Designed a full public marketing website with functional global search and live content (pricing, contact info) synced directly from the ERP's own Settings module",
+    ],
+    useTechnology: [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "TanStack Query",
+      "Zustand",
+      "React Hook Form",
+      "Zod",
+      "Tailwind CSS",
+      "Radix UI",
+      "Recharts",
+    ],
+    live: "https://mobile-repair-erp.netlify.app/",
+    code: "https://github.com/anishazahan/Mobile-Repair-Service-ERP",
+    type: "Fullstack",
+  },
+  {
     id: "1",
     img: "/ecoomerce.png",
     name: "Multivendor E-Commerce",
