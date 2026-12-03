@@ -24,12 +24,11 @@ export const AboutSection = () => {
             className="relative"
           >
             <div className="relative z-10 rounded-sm overflow-hidden border border-white/10 shadow-2xl bg-[#111]">
-              {/* Fallback UI: Shows if the image URL is wrong */}
               {hasError ? (
                 <div className="w-full h-[450px] lg:h-[550px] flex flex-col items-center justify-center bg-[#0a0a0a] border border-[#b19777]/20">
                   <ImageOff className="text-[#b19777]/40 mb-4" size={48} />
                   <span className="text-[10px] text-[#b19777] font-black tracking-[0.4em] uppercase opacity-50">
-                    Artifact Missing
+                    Image Unavailable
                   </span>
                   <div
                     className="absolute inset-0 opacity-[0.03] pointer-events-none"
@@ -42,7 +41,6 @@ export const AboutSection = () => {
                 </div>
               ) : (
                 <div className="w-full h-[450px] lg:h-[550px] relative">
-                  {/* Loader: Shows while image is fetching */}
                   {!isImageLoaded && (
                     <div className="absolute inset-0 z-20 flex items-center justify-center bg-[#0a0a0a]">
                       <div className="w-12 h-12 border-2 border-[#b19777]/20 border-t-[#b19777] rounded-full animate-spin" />
@@ -50,8 +48,8 @@ export const AboutSection = () => {
                   )}
 
                   <Image
-                    src="/about.jpg" // Note: Ensure this path is correct
-                    alt="Anisha Zahan Architecture"
+                    src="/about.jpg"
+                    alt="Anisha Zahan — Frontend Engineer"
                     fill
                     priority
                     onLoadingComplete={() => setIsImageLoaded(true)}
@@ -62,7 +60,6 @@ export const AboutSection = () => {
                     `}
                   />
 
-                  {/* Thematic Overlays */}
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-[#0a0a0a]/20 to-transparent pointer-events-none" />
                   <div className="absolute inset-0 bg-black/20 mix-blend-overlay pointer-events-none" />
                 </div>
@@ -82,10 +79,8 @@ export const AboutSection = () => {
                 <div className="w-8 h-[1px] bg-[#b19777]/50 my-3" />
                 <p className="text-[10px] leading-relaxed tracking-[0.3em] text-gray-300 font-bold uppercase">
                   Commercial <br />
-                  <span className="text-white">Artifacts</span> Built
+                  <span className="text-white">Projects</span> Built
                 </p>
-
-                {/* Decorative Corner */}
                 <div className="absolute -top-2 -left-2 w-2 h-2 border-t border-l border-[#b19777]/50" />
               </div>
             </motion.div>
@@ -99,7 +94,7 @@ export const AboutSection = () => {
               viewport={{ once: true }}
               className="text-[#b19777] text-xs tracking-[0.5em] font-bold uppercase mb-4 block"
             >
-              Philosophy
+              Who I Am
             </motion.span>
 
             <motion.h2
@@ -108,9 +103,9 @@ export const AboutSection = () => {
               viewport={{ once: true }}
               className="text-4xl md:text-5xl font-black tracking-tight mb-8 leading-tight"
             >
-              Developing Scalable <br />
+              Building Interfaces <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#b19777] to-white italic">
-                Digital Foundations.
+                People Actually Enjoy.
               </span>
             </motion.h2>
 
@@ -118,13 +113,13 @@ export const AboutSection = () => {
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
-              className="text-gray-400 text-lg leading-relaxed mb-8 border-l-2 border-[#b19777]/30 pl-6"
+              className="text-gray-400 text-lg leading-relaxed mb-6 border-l-2 border-[#b19777]/30 pl-6"
             >
-              I&apos;m Anisha Zahan Hashi. With 3 years of professional
-              expertise in React.js, Next.js, and TypeScript, I specialize in
-              building scalable, high-performance web applications. I&apos;m
-              passionate about creating exceptional user experiences while
-              maintaining clean, maintainable code architecture.
+              Hey, I&apos;m Anisha Zahan Hashi — a frontend engineer with 3
+              years of hands-on experience building production-grade web apps
+              with React, Next.js, and TypeScript. I care deeply about clean
+              architecture, pixel-perfect UI, and writing code that other
+              developers can actually read and maintain.
             </motion.p>
 
             <motion.p
@@ -132,16 +127,16 @@ export const AboutSection = () => {
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
               transition={{ delay: 0.2 }}
-              className="text-gray-400 text-sm leading-relaxed"
+              className="text-gray-500 text-sm leading-relaxed mb-10"
             >
-              I focus on solving complex frontend challenges, optimizing
-              application performance, and implementing industry-leading best
-              practices. My commitment is to deliver products that not only meet
-              technical requirements but exceed user expectations.
+              Right now I&apos;m at KuiperZ, where I build and maintain complex
+              ERP modules — everything from payroll systems to real-time
+              tracking. Outside of work, I&apos;m pushing into backend and cloud
+              engineering to become a stronger full-stack engineer.
             </motion.p>
 
             {/* Feature Grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-12">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               {[
                 {
                   icon: <Code2 size={20} />,

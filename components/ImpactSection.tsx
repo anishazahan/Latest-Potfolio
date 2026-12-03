@@ -1,15 +1,15 @@
 "use client";
 import { motion } from "framer-motion";
-import { LuGlobe, LuShieldCheck, LuZap } from "react-icons/lu";
+import { LuBriefcase, LuGlobe, LuShieldCheck, LuZap } from "react-icons/lu";
 
 const ImpactSection = () => {
   const impactItems = [
     {
       title: "Current Availability",
-      content: "Open for High-Impact Commercial/SASS Projects",
-      sub: "Remote  Roles",
+      content: "Open for SaaS & Commercial Projects",
+      sub: "Remote Collaboration",
       icon: <LuZap />,
-      size: "md:col-span-8",
+      size: "md:col-span-4",
       color: "bg-[#b19777]/10",
     },
     {
@@ -20,10 +20,18 @@ const ImpactSection = () => {
       size: "md:col-span-4",
       color: "bg-white/[0.02]",
     },
+    {
+      title: "Work Style",
+      content: "Agile & Async Friendly",
+      sub: "Jira · Slack · GitHub",
+      icon: <LuBriefcase />,
+      size: "md:col-span-4",
+      color: "bg-white/[0.02]",
+    },
   ];
 
   return (
-    <section className=" py-10 lg:py-24 bg-[#0a0a0a] text-white px-6 md:px-16 border-t border-white/5">
+    <section className="py-10 lg:py-24 bg-[#0a0a0a] text-white px-6 md:px-16 border-t border-white/5">
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="mb-16">
@@ -32,17 +40,17 @@ const ImpactSection = () => {
             whileInView={{ opacity: 1 }}
             className="text-[#b19777] text-xs tracking-[0.5em] font-bold uppercase mb-4 block"
           >
-            Operational Excellence
+            Working Together
           </motion.span>
           <h2 className="text-4xl md:text-5xl font-black tracking-tighter leading-tight">
-            Seamless Partnership. <br />
+            How I Work. <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#b19777] to-white italic">
-              Guaranteed Impact.
+              What to Expect.
             </span>
           </h2>
         </div>
 
-        {/* Bento Grid */}
+        {/* Grid */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-4">
           {impactItems.map((item, idx) => (
             <motion.div
@@ -56,12 +64,11 @@ const ImpactSection = () => {
               }}
               viewport={{ once: true }}
               className={`
-                relative overflow-hidden group p-8 md:p-12 border border-white/5 rounded-sm
+                relative overflow-hidden group p-8 md:p-10 border border-white/5 rounded-sm
                 transition-all duration-500 hover:border-[#b19777]/30
                 ${item.size} ${item.color}
               `}
             >
-              {/* Animated Corner Accent */}
               <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-br from-[#b19777]/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-2xl" />
 
               <div className="relative z-10 flex flex-col h-full justify-between">
@@ -75,11 +82,11 @@ const ImpactSection = () => {
                   />
                 </div>
 
-                <div className="mt-12">
+                <div className="mt-10">
                   <p className="text-[#b19777] text-[10px] font-bold tracking-[0.3em] uppercase mb-2">
                     {item.title}
                   </p>
-                  <h3 className="text-2xl md:text-3xl font-bold mb-2 group-hover:text-[#b19777] transition-colors duration-500 leading-tight">
+                  <h3 className="text-xl md:text-2xl font-bold mb-2 group-hover:text-[#b19777] transition-colors duration-500 leading-tight">
                     {item.content}
                   </h3>
                   <p className="text-gray-500 text-sm font-medium tracking-wide">
@@ -87,21 +94,16 @@ const ImpactSection = () => {
                   </p>
                 </div>
               </div>
-
-              {/*  Numbering */}
-              <div className="absolute -bottom-6 -right-2 text-white/[0.02] font-black text-8xl group-hover:text-[#b19777]/5 transition-colors">
-                {idx + 1}
-              </div>
             </motion.div>
           ))}
         </div>
 
-        {/*  Indicators */}
-        <div className="mt-12 flex flex-wrap gap-8 justify-start ">
+        {/* Indicators */}
+        <div className="mt-12 flex flex-wrap gap-8 justify-start">
           {[
             "Production Ready",
             "Agile Workflow",
-            "User-Centric Architecture",
+            "Clean Codebase",
             "Performance First",
           ].map((tag) => (
             <div key={tag} className="flex items-center gap-2">

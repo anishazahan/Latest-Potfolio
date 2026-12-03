@@ -42,12 +42,12 @@ const PortfolioSection = () => {
               whileInView={{ opacity: 1 }}
               className="text-[#b19777] text-xs tracking-[0.5em] font-bold uppercase mb-4 block"
             >
-              Case Studies
+              Recent Work
             </motion.span>
             <h2 className="text-5xl md:text-6xl font-black tracking-tighter leading-tight">
               Selected{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#b19777] to-white italic">
-                Artifacts.
+                Projects.
               </span>
             </h2>
           </div>

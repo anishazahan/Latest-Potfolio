@@ -95,12 +95,12 @@ const ContactSection = () => {
             whileInView={{ opacity: 1 }}
             className="text-[#b19777] text-xs tracking-[0.5em] font-bold uppercase mb-4 block"
           >
-            Communication
+            Get In Touch
           </motion.span>
           <h2 className="text-5xl md:text-7xl font-black tracking-tighter leading-[0.85]">
-            Let’s Build the <br />
+            Have a Project <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#b19777] to-white italic">
-              Future Together.
+              in Mind?
             </span>
           </h2>
         </div>
@@ -274,7 +274,7 @@ const ContactSection = () => {
                 whileTap={{ scale: 0.98 }}
                 className="w-full md:w-auto bg-[#b19777] text-black px-12 py-5 font-black text-xs tracking-[0.3em] uppercase flex items-center justify-center gap-4 hover:bg-white transition-colors group disabled:opacity-50"
               >
-                {isSubmitting ? "TRANSMITTING..." : "INDEPENDENT INQUIRY"}
+                {isSubmitting ? "SENDING..." : "SEND MESSAGE"}
                 <LuArrowRight className="group-hover:translate-x-2 transition-transform" />
               </motion.button>
             </form>

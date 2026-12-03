@@ -61,10 +61,10 @@ const TestimonialSlider = () => {
       <div className="max-w-7xl mx-auto px-6 mb-5 flex justify-between items-end">
         <div>
           <span className="text-[#b19777] text-xs tracking-[0.5em] font-bold uppercase mb-4 block">
-            Endorsements
+            Kind Words
           </span>
           <h2 className="text-4xl md:text-5xl font-black tracking-tighter">
-            What Clients{" "}
+            What People{" "}
             <span className="italic text-transparent bg-clip-text bg-gradient-to-r from-[#b19777] to-white">
               Say.
             </span>

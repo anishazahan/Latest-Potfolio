@@ -14,6 +14,7 @@ import React, { useEffect, useRef, useState } from "react";
 const navItems = [
   { label: "HOME", href: "#home" },
   { label: "EXPERIENCE", href: "#experience" },
+  { label: "SKILLS", href: "#skills" },
   { label: "SERVICES", href: "#services" },
   { label: "PORTFOLIO", href: "#portfolio" },
   { label: "CONTACT", href: "#contact" },
@@ -341,9 +342,9 @@ const PortfolioHero = () => {
               animate="visible"
               className="text-gray-400 text-sm sm:text-base md:text-lg max-w-lg md:max-w-xl lg:max-w-2xl border-l-2 sm:border-l-3 md:border-l-4 border-[#b19777] pl-4 sm:pl-6 md:pl-8 mb-6 md:mb-8"
             >
-              Architecting high performance web systems with 3 years of
-              technical mastery. Specializing in React architectures that bridge
-              design and scalable code.
+              I build fast, clean web apps with React and Next.js — 3
+              years of shipping production code, from complex ERP systems to
+              pixel-perfect landing pages.
             </motion.p>
 
             <motion.div
