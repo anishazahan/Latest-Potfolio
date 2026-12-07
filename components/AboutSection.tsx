@@ -49,7 +49,7 @@ export const AboutSection = () => {
 
                   <Image
                     src="/about.jpg"
-                    alt="Anisha Zahan — Frontend Engineer"
+                    alt="Anisha Zahan | Frontend Engineer"
                     fill
                     priority
                     onLoadingComplete={() => setIsImageLoaded(true)}
@@ -115,7 +115,7 @@ export const AboutSection = () => {
               viewport={{ once: true }}
               className="text-gray-400 text-lg leading-relaxed mb-6 border-l-2 border-[#b19777]/30 pl-6"
             >
-              Hey, I&apos;m Anisha Zahan Hashi — a frontend engineer with 3
+              Hey, I&apos;m Anisha Zahan Hashi a frontend engineer with 3.5+
               years of hands-on experience building production-grade web apps
               with React, Next.js, and TypeScript. I care deeply about clean
               architecture, pixel-perfect UI, and writing code that other
@@ -130,8 +130,8 @@ export const AboutSection = () => {
               className="text-gray-500 text-sm leading-relaxed mb-10"
             >
               Right now I&apos;m at KuiperZ, where I build and maintain complex
-              ERP modules — everything from payroll systems to real-time
-              tracking. Outside of work, I&apos;m pushing into backend and cloud
+              ERP modules everything from payroll systems to real-time tracking.
+              Outside of work, I&apos;m pushing into backend and cloud
               engineering to become a stronger full-stack engineer.
             </motion.p>
 

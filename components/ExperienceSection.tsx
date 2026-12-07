@@ -7,9 +7,9 @@ export const ExperienceSection = () => {
     {
       company: "KuiperZ",
       role: "Associate Software Engineer",
-      period: "Oct 2023 – Present",
-      type: "Full Time — Remote",
-      desc: "Building and maintaining a scalable ERP web application with React, Next.js, and TypeScript. Developed core modules for asset tracking, payroll, attendance, leave management, and reporting — including Google Maps integration, live location tracking, PDF/Excel exports, and analytics dashboards. Working closely with cross-functional teams in an agile setup.",
+      period: "Oct 2023 | Present",
+      type: "Full Time | Remote",
+      desc: "Building and maintaining a scalable ERP web application with React, Next.js, and TypeScript. Developed core modules for asset tracking, payroll, attendance, leave management, and reporting  including Google Maps integration, live location tracking, PDF/Excel exports, and analytics dashboards. Working closely with cross-functional teams in an agile setup.",
       tech: [
         "Next.js",
         "TypeScript",
@@ -25,7 +25,7 @@ export const ExperienceSection = () => {
       role: "MERN Stack Developer Intern",
       period: "April 2023 – Sept 2023",
       type: "Internship",
-      desc: "Worked on a multivendor e-commerce platform — debugging complex state management issues, building reusable components, and refining the UI with Tailwind CSS.",
+      desc: "Worked on a multivendor e-commerce platform  debugging complex state management issues, building reusable components, and refining the UI with Tailwind CSS.",
       tech: ["React", "Node.js", "Tailwind", "Git"],
       current: false,
     },
@@ -56,7 +56,7 @@ export const ExperienceSection = () => {
             Evolution.
           </h2>
           <p className="text-gray-500 text-sm max-w-[280px] leading-relaxed">
-            Every role has shaped how I think about building software — from
+            Every role has shaped how I think about building software from
             writing my first production component to architecting full ERP
             modules.
           </p>

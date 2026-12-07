@@ -104,7 +104,7 @@ export const ServicesSection = () => {
             whileInView={{ opacity: 1 }}
             className="text-gray-500 text-sm max-w-[300px] leading-relaxed mb-2"
           >
-            From architecture to animations — I handle the full frontend
+            From architecture to animations . I handle the full frontend
             lifecycle so your product ships fast and feels right.
           </motion.p>
         </div>

@@ -79,13 +79,17 @@ const CountUp = ({
     if (isInView) springValue.set(value);
   }, [isInView, value, springValue]);
 
+  const decimals = value % 1 !== 0 ? 1 : 0;
+
   useEffect(() => {
-    return springValue.on("change", (v) => setDisplayValue(Math.floor(v)));
-  }, [springValue]);
+    return springValue.on("change", (v) =>
+      setDisplayValue(parseFloat(v.toFixed(decimals))),
+    );
+  }, [springValue, decimals]);
 
   return (
     <span ref={ref}>
-      {displayValue}
+      {decimals > 0 ? displayValue.toFixed(1) : displayValue}
       {suffix}
     </span>
   );
@@ -182,16 +186,18 @@ const PortfolioHero = () => {
       </FloatingTech>
 
       <FloatingTech x="40%" y="81%" delay={0.9}>
-        <div className="text-[#764abc] font-bold">●</div>
+        <div className="bg-[#e0234e] p-1 rounded-sm text-white font-black text-[9px] leading-none px-1.5">
+          N
+        </div>
         <span className="text-[10px] font-bold tracking-widest text-primary">
-          REDUX TOOLKIT
+          NEST JS
         </span>
       </FloatingTech>
 
       <FloatingTech x="65%" y="70%" delay={1.1}>
-        <div className="text-primary font-bold">⚡</div>
+        <div className="text-[#336791] font-bold text-base leading-none">🐘</div>
         <span className="text-[10px] font-bold tracking-widest text-primary">
-          RTK QUERY
+          POSTGRESQL
         </span>
       </FloatingTech>
 
@@ -342,8 +348,8 @@ const PortfolioHero = () => {
               animate="visible"
               className="text-gray-400 text-sm sm:text-base md:text-lg max-w-lg md:max-w-xl lg:max-w-2xl border-l-2 sm:border-l-3 md:border-l-4 border-[#b19777] pl-4 sm:pl-6 md:pl-8 mb-6 md:mb-8"
             >
-              I build fast, clean web apps with React and Next.js — 3
-              years of shipping production code, from complex ERP systems to
+              I build fast, clean web apps with React and Next.js , 3.5+ years
+              of shipping production code, from complex ERP systems to
               pixel-perfect landing pages.
             </motion.p>
 
@@ -376,7 +382,7 @@ const PortfolioHero = () => {
             <div className="flex  lg:flex-col gap-6 sm:gap-8 md:gap-12 lg:gap-16 mb-0 lg:mb-12 w-full lg:w-auto">
               <div className="text-right flex-1 lg:flex-auto">
                 <h3 className="text-primary text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black italic flex justify-end">
-                  <CountUp value={3} />
+                  <CountUp value={3.5} suffix="+" />
                 </h3>
                 <p className="text-[10px] sm:text-[11px] tracking-[0.3em] sm:tracking-[0.2em] text-gray-500 font-bold uppercase mt-2">
                   Years Professional Experience
@@ -384,7 +390,7 @@ const PortfolioHero = () => {
               </div>
               <div className="text-right flex-1 lg:flex-auto">
                 <h3 className="text-primary text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black italic">
-                  <CountUp value={4} suffix="+" />
+                  <CountUp value={4.5} suffix="+" />
                 </h3>
                 <p className="text-[10px] sm:text-[11px] tracking-[0.3em] sm:tracking-[0.3em] text-gray-500 font-bold uppercase mt-2">
                   Working Experience

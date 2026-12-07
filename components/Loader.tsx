@@ -88,17 +88,24 @@ export default function Loader() {
             </div>
 
             {/* Stack Indicator */}
-            <div className="mt-12 flex justify-center gap-6">
-              {["REACT", "TS", "NEXT", "REDUX", "RTK QUERY"].map((tech, i) => (
-                <motion.span
-                  key={tech}
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 0.4 }}
-                  transition={{ delay: i * 0.1 }}
-                  className="text-[9px] font-bold tracking-tighter text-white border border-white/20 px-2 py-1"
-                >
-                  {tech}
-                </motion.span>
+            <div className="mt-10 flex flex-col items-center gap-2">
+              {[
+                ["REACT", "NEXT.JS", "TYPESCRIPT", "NODE.JS", "NEST.JS"],
+                ["POSTGRESQL", "PRISMA", "DOCKER", "TAILWIND", "FRAMER"],
+              ].map((row, rowIdx) => (
+                <div key={rowIdx} className="flex justify-center gap-3">
+                  {row.map((tech, i) => (
+                    <motion.span
+                      key={tech}
+                      initial={{ opacity: 0 }}
+                      animate={{ opacity: 0.4 }}
+                      transition={{ delay: rowIdx * 0.3 + i * 0.08 }}
+                      className="text-[8px] font-bold tracking-tighter text-white border border-white/20 px-2 py-1"
+                    >
+                      {tech}
+                    </motion.span>
+                  ))}
+                </div>
               ))}
             </div>
           </motion.div>

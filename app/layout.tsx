@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Anisha Zahan | Frontend Engineer",
   description:
-    "Frontend engineer with 3 years of experience building production-grade web applications with React, Next.js, and TypeScript.",
+    "Frontend engineer with 3.5+ years of experience building production-grade web applications with React, Next.js, and TypeScript.",
 };
 
 export default function RootLayout({
