@@ -118,7 +118,7 @@ export const AboutSection = () => {
               Hey, I&apos;m Anisha Zahan Hashi a frontend engineer with 3.5+
               years of hands-on experience building production-grade web apps
               with React, Next.js, and TypeScript. I care deeply about clean
-              architecture, pixel-perfect UI, and writing code that other
+              architecture, pixel perfect UI, and writing code that other
               developers can actually read and maintain.
             </motion.p>
 

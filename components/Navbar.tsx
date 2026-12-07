@@ -9,6 +9,13 @@ import {
 import { Github, Linkedin, Mail, Menu, X } from "lucide-react";
 import Link from "next/link";
 import React, { useEffect, useRef, useState } from "react";
+import { LuBrainCircuit } from "react-icons/lu";
+import {
+  SiNestjs,
+  SiNextdotjs,
+  SiPostgresql,
+  SiTypescript,
+} from "react-icons/si";
 
 // Navigation items data
 const navItems = [
@@ -168,36 +175,37 @@ const PortfolioHero = () => {
     <div className="relative bg-[#0a0a0a] text-white min-h-screen overflow-hidden selection:bg-[#b19777] selection:text-black">
       {/* --- FLOATING TECH STACK  --- */}
       <FloatingTech x="35%" y="25%" delay={0.5}>
-        <div className="bg-[#007acc] p-1.5 rounded-md text-white font-bold text-xs">
-          TS
-        </div>
+        <SiTypescript className="text-[#3178c6]" size={18} />
         <span className="text-[10px] font-bold tracking-widest text-primary">
           TYPESCRIPT
         </span>
       </FloatingTech>
 
       <FloatingTech x="75%" y="15%" delay={0.7}>
-        <div className="bg-white p-1 rounded-full">
-          <div className="bg-black w-4 h-4 rounded-full" />
-        </div>
+        <SiNextdotjs className="text-white" size={18} />
         <span className="text-[10px] font-bold tracking-widest text-primary">
           NEXT JS
         </span>
       </FloatingTech>
 
       <FloatingTech x="40%" y="81%" delay={0.9}>
-        <div className="bg-[#e0234e] p-1 rounded-sm text-white font-black text-[9px] leading-none px-1.5">
-          N
-        </div>
+        <SiNestjs className="text-[#e0234e]" size={18} />
         <span className="text-[10px] font-bold tracking-widest text-primary">
           NEST JS
         </span>
       </FloatingTech>
 
       <FloatingTech x="65%" y="70%" delay={1.1}>
-        <div className="text-[#336791] font-bold text-base leading-none">🐘</div>
+        <SiPostgresql className="text-[#336791]" size={18} />
         <span className="text-[10px] font-bold tracking-widest text-primary">
           POSTGRESQL
+        </span>
+      </FloatingTech>
+
+      <FloatingTech x="82%" y="83%" delay={1.3}>
+        <LuBrainCircuit className="text-violet-400" size={18} />
+        <span className="text-[10px] font-bold tracking-widest text-primary">
+          RAG / LLM
         </span>
       </FloatingTech>
 
@@ -349,8 +357,8 @@ const PortfolioHero = () => {
               className="text-gray-400 text-sm sm:text-base md:text-lg max-w-lg md:max-w-xl lg:max-w-2xl border-l-2 sm:border-l-3 md:border-l-4 border-[#b19777] pl-4 sm:pl-6 md:pl-8 mb-6 md:mb-8"
             >
               I build fast, clean web apps with React and Next.js , 3.5+ years
-              of shipping production code, from complex ERP systems to
-              pixel-perfect landing pages.
+              of shipping production code, from complex ERP systems to pixel
+              perfect landing pages.
             </motion.p>
 
             <motion.div

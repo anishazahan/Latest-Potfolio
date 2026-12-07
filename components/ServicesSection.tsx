@@ -18,7 +18,7 @@ export const ServicesSection = () => {
       id: "01",
       title: "Frontend Architecture",
       icon: <LuCode />,
-      desc: "Designing scalable, maintainable frontend architectures using React and Next.js with TypeScript. Emphasis on modular patterns, domain-driven structure, clean abstractions, and predictable state management using Redux Toolkit, RTK Query, and React Hook Form with validation",
+      desc: "Designing scalable, maintainable frontend architectures using React and Next.js with TypeScript. Emphasis on modular patterns, domain driven structure, clean abstractions, and predictable state management using Redux Toolkit, RTK Query, and React Hook Form with validation",
       tags: [
         "Scalability",
         "React.js",
@@ -31,7 +31,7 @@ export const ServicesSection = () => {
       id: "02",
       title: "High-Performance Web",
       icon: <LuActivity />,
-      desc: "Building blazing-fast web applications optimized for Core Web Vitals and Lighthouse scores. Leveraging SSR, ISR, dynamic imports, memoization, advanced caching strategies, and API optimization to deliver exceptional performance at scale.",
+      desc: "Building blazing fast web applications optimized for Core Web Vitals and Lighthouse scores. Leveraging SSR, ISR, dynamic imports, memoization, advanced caching strategies, and API optimization to deliver exceptional performance at scale.",
       tags: ["Performance", "SEO", "Web Vitals", "Optimization"],
     },
     {
@@ -45,7 +45,7 @@ export const ServicesSection = () => {
       id: "04",
       title: "Design Systems & UI/UX Engineering",
       icon: <LuComponent />,
-      desc: "Creating pixel-perfect, responsive, and accessible design systems that mirror Figma designs exactly. Building reusable UI components with Tailwind CSS and Shadcn UI, ensuring consistency, scalability, and WCAG-compliant accessibility across products.",
+      desc: "Creating pixel perfect, responsive, and accessible design systems that mirror Figma designs exactly. Building reusable UI components with Tailwind CSS and Shadcn UI, ensuring consistency, scalability, and WCAG-compliant accessibility across products.",
       tags: [
         "Pixel Perfect",
         "Design Systems",
@@ -67,7 +67,7 @@ export const ServicesSection = () => {
       id: "06",
       title: "Hybrid Mobile Solutions",
       icon: <LuSmartphone />,
-      desc: "Developing cross-platform mobile applications using React Native and Capacitor. Sharing business logic across web and mobile while ensuring native-level performance, smooth animations, and consistent UX across iOS and Android.",
+      desc: "Developing cross-platform mobile applications using React Native and Capacitor. Sharing business logic across web and mobile while ensuring native level performance, smooth animations, and consistent UX across iOS and Android.",
       tags: ["React Native", "Capacitor", "iOS", "Android"],
     },
   ];

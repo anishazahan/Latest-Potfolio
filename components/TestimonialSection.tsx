@@ -20,7 +20,7 @@ const TestimonialSlider = () => {
       name: "Ameliasoft",
       role: "Software Agency",
       content:
-        "I would highly recommend her services. We worked together on complex animations and the pixel-perfect delivery was outstanding.",
+        "I would highly recommend her services. We worked together on complex animations and the pixel perfect delivery was outstanding.",
       image: "/amelio.webp",
     },
     {

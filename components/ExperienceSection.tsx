@@ -34,7 +34,7 @@ export const ExperienceSection = () => {
       role: "Frontend Developer Intern",
       period: "Nov 2022 – Jan 2023",
       type: "Internship",
-      desc: "Built the frontend for a client-facing job portal, focusing on responsive design, clean code structure, and cross-browser compatibility.",
+      desc: "Built the frontend for a client facing job portal, focusing on responsive design, clean code structure, and cross-browser compatibility.",
       tech: ["React.js", "Next.js", "Context API", "Sass"],
       current: false,
     },
